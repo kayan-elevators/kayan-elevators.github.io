@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/_next/static/chunks/2-ue40fbvxqhl.js"
+6:I[22016,["$2","$5"],""]
+8:"/_next/static/chunks/3udik9finiy10.js"
+9:"/_next/static/chunks/0uhh1rp2ugroy.js"
+a:I[13865,["$2","$8","$9"],"default"]
+b:I[2971,["$2","$8","$9"],"default"]
+c:I[32177,["$2","$8","$9"],"default"]
+d:I[27641,["$2","$8","$9"],"default"]
+e:I[55786,["$2","$8","$9"],"default"]
+f:I[48005,["$2","$8","$9"],"default"]
+10:I[43577,["$2","$8","$9"],"default"]
+11:I[9614,["$2","$8","$9"],"default"]
+12:I[96439,["$2","$8","$9"],"default"]
+13:I[75854,["$2","$8","$9"],"default"]
+14:I[13642,["$2","$8","$9"],"default"]
+15:I[97367,["$2"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/34n9_g1t86lkd.css","style"]
+:HL["/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/861d9be630ba44be-s.p.0da8nscnv1nkd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$La",null,{"children":[["$","$Lb",null,{}],["$","main",null,{"id":"main","children":[["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}]]}],["$","$L14",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/3udik9finiy10.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0uhh1rp2ugroy.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/34n9_g1t86lkd.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"qIkQ4W_variable Fq9MNq_variable","children":["$","body",null,{"children":[["$","a",null,{"href":"#main","className":"sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[60] focus:bg-bronze focus:px-5 focus:py-3 focus:font-semibold focus:text-ink","children":"تخطَّ إلى المحتوى"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"كيان للمصاعد\",\"alternateName\":\"KAYAN ELEVATORS\",\"slogan\":\"نرتقي بالجودة… لنصل إلى الأمان\",\"description\":\"شركة متخصصة في توريد وتركيب وصيانة وإحلال وتجديد وتحديث المصاعد الكهربائية والهيدروليكية، بخبرة تزيد على 15 عامًا ومشروعات سكنية وتجارية وفندقية وطبية في مختلف أنحاء الجمهورية.\",\"areaServed\":\"EG\",\"knowsAbout\":[\"توريد وتركيب المصاعد\",\"صيانة المصاعد\",\"إحلال وتجديد وتحديث المصاعد\",\"المصاعد الكهربائية\",\"المصاعد الهيدروليكية\"]}"}}],["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"flex min-h-screen items-center justify-center bg-ink px-5 text-center text-white","children":["$","div",null,{"children":[["$","p",null,{"className":"text-sm font-semibold tracking-[0.3em] text-bronze","dir":"ltr","children":"404"}],["$","h1",null,{"className":"mt-4 text-3xl font-bold sm:text-4xl","children":"هذا الطابق غير موجود"}],["$","p",null,{"className":"mx-auto mt-4 max-w-md leading-8 text-white/70","children":"الصفحة التي تبحث عنها غير متاحة. ارجع إلى الصفحة الرئيسية وتابع من هناك."}],["$","$L6",null,{"href":"/","className":"mt-8 inline-block bg-white px-8 py-4 font-semibold text-ink transition hover:bg-bronze hover:text-white","children":"الصفحة الرئيسية"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/34n9_g1t86lkd.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"ZMxKoN3OLA3WdMnYDDumf"}
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1f:I[27201,["$2"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"كيان للمصاعد | نرتقي بالجودة… لنصل إلى الأمان"}],["$","meta","1",{"name":"description","content":"شركة متخصصة في توريد وتركيب وصيانة وإحلال وتجديد وتحديث المصاعد الكهربائية والهيدروليكية، بخبرة تزيد على 15 عامًا ومشروعات سكنية وتجارية وفندقية وطبية في مختلف أنحاء الجمهورية."}],["$","meta","2",{"name":"keywords","content":"مصاعد,تركيب مصاعد,صيانة مصاعد,إحلال وتجديد مصاعد,مصاعد هيدروليكية,كيان للمصاعد,مصاعد مصر"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"property":"og:title","content":"كيان للمصاعد"}],["$","meta","5",{"property":"og:description","content":"شركة متخصصة في توريد وتركيب وصيانة وإحلال وتجديد وتحديث المصاعد الكهربائية والهيدروليكية، بخبرة تزيد على 15 عامًا ومشروعات سكنية وتجارية وفندقية وطبية في مختلف أنحاء الجمهورية."}],["$","meta","6",{"property":"og:site_name","content":"كيان للمصاعد"}],["$","meta","7",{"property":"og:locale","content":"ar_EG"}],["$","meta","8",{"property":"og:image","content":"http://localhost:3000/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"كيان للمصاعد — نرتقي بالجودة… لنصل إلى الأمان"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"كيان للمصاعد"}],["$","meta","15",{"name":"twitter:description","content":"شركة متخصصة في توريد وتركيب وصيانة وإحلال وتجديد وتحديث المصاعد الكهربائية والهيدروليكية، بخبرة تزيد على 15 عامًا ومشروعات سكنية وتجارية وفندقية وطبية في مختلف أنحاء الجمهورية."}],["$","meta","16",{"name":"twitter:image","content":"http://localhost:3000/og.png"}],["$","link","17",{"rel":"icon","href":"/icon.svg?icon.2mpe9inytqh0a.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1f","18",{}]]
